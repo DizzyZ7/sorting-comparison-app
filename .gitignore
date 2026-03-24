@@ -1,0 +1,22 @@
+# Ignore build outputs
+bin/
+obj/
+
+# Visual Studio settings
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider settings
+.idea/
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+/.DS_Store
+
+# Logs
+*.log
